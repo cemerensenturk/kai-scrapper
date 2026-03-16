@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# Mac
+.DS_Store
+
+# Python build
+dist/
+build/
+
+# PDF çıktıları
+*.pdf
+
+# IDE
+.vscode/
+.idea/

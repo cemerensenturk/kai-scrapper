@@ -1,0 +1,6 @@
+streamlit
+beautifulsoup4
+requests
+readability-lxml
+markdown
+pdfkit
