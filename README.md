@@ -105,3 +105,4 @@ https://docs.python.org/3/tutorial/index.html
 https://blog.cloudflare.com/what-is-cloudflare/
 https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/
 https://www.ibm.com/topics/artificial-intelligence
+https://afd.calpoly.edu/web/sample-tables
